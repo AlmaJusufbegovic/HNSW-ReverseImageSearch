@@ -4,6 +4,8 @@ Reverse image search on the Oxford Flowers 102 dataset using Approximate Nearest
 
 **Authors:** Hana Mahmutovic, Alma Jusufbegovic
 
+<img width="1193" height="758" alt="image" src="https://github.com/user-attachments/assets/49861238-87e7-4785-bca1-9b2f6b0c9184" />
+
 ## How it works
 
 1. All 8,189 images (train, validation and test splits) are loaded with `torchvision`.
